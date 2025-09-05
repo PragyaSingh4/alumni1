@@ -1,0 +1,19 @@
+{
+  "name": "alumni-connect",
+  "version": "1.0.0",
+  "description": "Modern alumni-student engagement platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run frontend\" \"npm run backend\"",
+    "frontend": "cd frontend && npm start",
+    "backend": "cd backend && npm run dev",
+    "ai-service": "cd ai-service && python app.py",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ../ai-service && pip install -r requirements.txt"
+  },
+  "keywords": ["alumni", "mentorship", "networking", "education"],
+  "author": "AlumniConnect Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
